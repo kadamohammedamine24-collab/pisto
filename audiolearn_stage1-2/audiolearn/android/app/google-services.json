@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1004443953896",
+    "project_id": "odyo-2a37f",
+    "storage_bucket": "odyo-2a37f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1004443953896:android:d6e6616c90a7007a6df75d",
+        "android_client_info": {
+          "package_name": "com.example.audiolearn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-o52lZib0Av7Qz56eSVZ_7stKBa1V2HA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
