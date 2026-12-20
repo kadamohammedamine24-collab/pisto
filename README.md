@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AudioLearn — Étapes 1 & 2
 
 Application Flutter (audiolivres, cours, podcasts) avec Firebase.
@@ -58,3 +59,7 @@ repositories, services) · `lib/features/*` (auth, home, listening, library, pro
 - Polices : `google_fonts` télécharge les polices à l'exécution ; pour un usage
   hors ligne, embarquez-les dans `assets/fonts`.
 - Nom de l'app (`AppConstants.appName`) : provisoire.
+=======
+# pisto
+flutter
+>>>>>>> 5cff3a63a617d4fbb26accade520f575e9b6bb92
